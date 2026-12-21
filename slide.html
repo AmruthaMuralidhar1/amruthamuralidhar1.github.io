@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Designing the few minutes between getting matched and getting in the right car."
+    />
+    <title>Slide In | Amrutha Muralidhar</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header id="top" class="site-top site-width">
+      <a class="plain-wordmark" href="index.html">Amrutha Muralidhar</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#work">Work</a><a href="index.html#about">About</a
+        ><a href="index.html#skills">Skills</a>
+      </nav>
+    </header>
+    <main id="main" class="case site-width">
+      <p class="breadcrumbs">
+        <a class="text-link" href="index.html#work">← All work</a
+        ><span>Case study 01 / 06</span>
+      </p>
+      <header class="case-head">
+        <p class="eyebrow">Slide In <span>·</span> Independent concept</p>
+        <h1>A pickup point is more than a pin</h1>
+        <p class="case-deck">
+          Designing the few minutes between getting matched and getting in the
+          right car.
+        </p>
+        <div class="case-actions">
+          <a class="action" href="slide-demo.html"
+            >Try the sample ride
+            <span class="arrow" aria-hidden="true">↗</span></a
+          >
+        </div>
+      </header>
+      <div class="case-hero">
+        <div class="project-preview preview-slide phones" aria-hidden="true">
+          <span class="project-preview-frame"
+            ><img
+              src="assets/images/slide-2.webp"
+              alt=""
+              width="780"
+              height="1530" /></span
+          ><span class="project-preview-frame"
+            ><img
+              src="assets/images/slide-3.webp"
+              alt=""
+              width="780"
+              height="1530" /></span
+          ><span class="project-preview-frame"
+            ><img
+              src="assets/images/slide-4.webp"
+              alt=""
+              width="780"
+              height="1530"
+          /></span>
+        </div>
+      </div>
+      <dl class="case-facts">
+        <div>
+          <dt>Scope</dt>
+          <dd>
+            Rider experience, service states, visual design and prototype.
+          </dd>
+        </div>
+        <div>
+          <dt>Design brief</dt>
+          <dd>
+            Make the meetup legible without making the rider read a map under
+            pressure.
+          </dd>
+        </div>
+        <div>
+          <dt>Status</dt>
+          <dd>
+            Clickable rider prototype. No field research, live rides or measured
+            results.
+          </dd>
+        </div>
+      </dl>
+      <div class="case-layout">
+        <aside class="contents">
+          <nav aria-label="Case study contents">
+            <p>On this page</p>
+            <ol>
+              <li>
+                <a href="#pickup"><span>01</span>The problem</a>
+              </li>
+              <li>
+                <a href="#evidence"
+                  ><span>02</span>What the interface must answer</a
+                >
+              </li>
+              <li>
+                <a href="#flow"
+                  ><span>03</span>Designing the ride in four states</a
+                >
+              </li>
+              <li>
+                <a href="#recovery"
+                  ><span>04</span>When the meetup goes wrong</a
+                >
+              </li>
+              <li>
+                <a href="#measure"><span>05</span>How I’d test it</a>
+              </li>
+            </ol>
+          </nav>
+        </aside>
+        <article class="case-body" aria-label="Slide In case study">
+          <section id="pickup" class="case-section">
+            <h2><span class="section-no">01</span>The problem</h2>
+            <p>
+              Picture a rider leaving Farringdon with one hand on a bag and the
+              other on a phone. The app says the car is nearly there. The map
+              pin looks close, but it doesn’t answer the question the rider
+              actually has: <em>which exit and which side of the road?</em> The
+              driver has a different problem: deciding where to stop and whether
+              the rider is already there.
+            </p>
+            <p>
+              I used a fictional evening ride from Farringdon to King’s Cross to
+              design that handoff. This is a concept, not a claim about a real
+              trip or a particular station’s pickup rules. I scoped it to the
+              rider side from destination choice to drop-off. The driver view,
+              curbside permissions and dispatch logic sit outside the prototype,
+              but they matter to whether the experience could work.
+            </p>
+            <figure class="study-artifact journey">
+              <figcaption>
+                <strong>Service sketch</strong
+                ><span
+                  >What needs to be true on both sides, before a rider can get
+                  in.</span
+                >
+              </figcaption>
+              <ol>
+                <li>
+                  <span>01 / Before match</span
+                  ><strong>Set a meeting point</strong>
+                  <p>Rider sees the pickup location with the fare choice.</p>
+                </li>
+                <li>
+                  <span>02 / On arrival</span
+                  ><strong>Agree where to wait</strong>
+                  <p>Rider and driver see the same named point.</p>
+                </li>
+                <li>
+                  <span>03 / Before boarding</span
+                  ><strong>Check the car</strong>
+                  <p>Rider can read the plate without opening another view.</p>
+                </li>
+              </ol>
+            </figure>
+          </section>
+          <section id="evidence" class="case-section">
+            <h2>
+              <span class="section-no">02</span>What the interface must answer
+            </h2>
+            <p>
+              For the design review, I checked how an existing ride service
+              handles pickup and identification. Uber’s rider help shows where
+              to find the car and driver details and asks riders to match the
+              plate before getting in. Its driver guidance recommends stopping
+              on the rider’s side of the road when it’s safe to do so. Those are
+              useful design precedents, not evidence that my layout is better.
+              They gave me two separate jobs to design for:
+            </p>
+            <ul>
+              <li>
+                <strong>Agree where to meet.</strong> Name a place both sides
+                can identify, and say what to do if either person can’t reach
+                it.
+              </li>
+              <li>
+                <strong>Recognise the right car.</strong> Put the plate and
+                vehicle description in the screen the rider already uses to
+                check arrival.
+              </li>
+            </ul>
+            <p>
+              The design constraint is attention. The pickup sheet has to make
+              sense at a glance, but the map is still useful when someone needs
+              to orient themselves. I kept both, with the sheet doing the work
+              the map can’t.
+            </p>
+            <figure class="study-artifact compare">
+              <figcaption>
+                <strong>Two ways to answer “where?”</strong
+                ><span
+                  >Exploratory comparison of layouts. Neither was
+                  user-tested.</span
+                >
+              </figcaption>
+              <div class="compare-grid">
+                <div>
+                  <div class="wire-map"><span></span></div>
+                  <div class="wire-sheet">
+                    <small>OPTION A / PIN FIRST</small
+                    ><strong>Driver arriving in 3 min</strong>
+                    <p>Follow the pin to your pickup.</p>
+                  </div>
+                  <p class="diagram-foot">
+                    Good for orientation. Leaves the rider to infer which exit
+                    or kerb to use.
+                  </p>
+                </div>
+                <div>
+                  <div class="wire-map named"><span></span></div>
+                  <div class="wire-sheet accepted">
+                    <small>OPTION B / NAMED PICKUP</small
+                    ><strong>Farringdon Station</strong>
+                    <p>Cowcross Street exit · by the bike racks</p>
+                  </div>
+                  <p class="diagram-foot">
+                    Gives both people a place they can say aloud. Needs
+                    reliable, maintained pickup labels.
+                  </p>
+                </div>
+              </div>
+            </figure>
+            <p>
+              <strong>Trade-off:</strong> a named meeting point is only useful
+              if it’s accurate and reachable. I would use a verified location
+              label on both sides, with one shared pickup identifier. If the
+              landmark is missing or the location is stale, the screen should
+              show that uncertainty rather than generate a confident
+              instruction.
+            </p>
+          </section>
+          <section id="flow" class="case-section">
+            <h2>
+              <span class="section-no">03</span>Designing the ride in four
+              states
+            </h2>
+            <p>
+              A pickup is easier to understand when the interface changes with
+              the question the rider is asking. Before confirmation it’s
+              <em>what am I agreeing to?</em> After matching it’s
+              <em>who am I looking for and where?</em> Once moving it’s
+              <em>when do I get there, and where will I get out?</em>
+            </p>
+            <div class="figure-set phone-set" data-count="2">
+              <figure class="app-figure">
+                <a
+                  class="image-link"
+                  href="assets/images/slide-1.webp"
+                  data-preview
+                  aria-label="Enlarge 01 · Choose a destination"
+                  ><img
+                    src="assets/images/slide-1.webp"
+                    alt="01 · Choose a destination"
+                    width="780"
+                    height="1530"
+                    loading="lazy"
+                    decoding="async"
+                  /><span class="expand" aria-hidden="true">+</span></a
+                >
+                <figcaption>
+                  <strong>01 · Choose a destination</strong
+                  ><span
+                    >Use a recent destination or start with the destination
+                    control.</span
+                  >
+                </figcaption>
+              </figure>
+              <figure class="app-figure">
+                <a
+                  class="image-link"
+                  href="assets/images/slide-2.webp"
+                  data-preview
+                  aria-label="Enlarge 02 · Compare ride options"
+                  ><img
+                    src="assets/images/slide-2.webp"
+                    alt="02 · Compare ride options"
+                    width="780"
+                    height="1530"
+                    loading="lazy"
+                    decoding="async"
+                  /><span class="expand" aria-hidden="true">+</span></a
+                >
+                <figcaption>
+                  <strong>02 · Compare ride options</strong
+                  ><span
+                    >Seats, ETA and price all stay in view before
+                    confirmation.</span
+                  >
+                </figcaption>
+              </figure>
+            </div>
+            <div class="figure-set phone-set" data-count="2">
+              <figure class="app-figure">
+                <a
+                  class="image-link"
+                  href="assets/images/slide-3.webp"
+                  data-preview
+                  aria-label="Enlarge 03 · Meet the driver"
+                  ><img
+                    src="assets/images/slide-3.webp"
+                    alt="03 · Meet the driver"
+                    width="780"
+                    height="1530"
+                    loading="lazy"
+                    decoding="async"
+                  /><span class="expand" aria-hidden="true">+</span></a
+                >
+                <figcaption>
+                  <strong>03 · Meet the driver</strong
+                  ><span
+                    >Station exit and landmark sit alongside the blue car and
+                    its plate.</span
+                  >
+                </figcaption>
+              </figure>
+              <figure class="app-figure">
+                <a
+                  class="image-link"
+                  href="assets/images/slide-4.webp"
+                  data-preview
+                  aria-label="Enlarge 04 · Follow the trip"
+                  ><img
+                    src="assets/images/slide-4.webp"
+                    alt="04 · Follow the trip"
+                    width="780"
+                    height="1530"
+                    loading="lazy"
+                    decoding="async"
+                  /><span class="expand" aria-hidden="true">+</span></a
+                >
+                <figcaption>
+                  <strong>04 · Follow the trip</strong
+                  ><span
+                    >Arrival time and drop-off entrance replace the pickup
+                    instructions.</span
+                  >
+                </figcaption>
+              </figure>
+            </div>
+            <p class="figure-note">
+              Sample UI. Times, prices, people, and pickup directions are
+              illustrative; the map is schematic.
+            </p>
+            <p>
+              The fare screen makes seats, wait and price comparable on two
+              rows. The match screen moves the registration plate next to the
+              driver and car. The final screen swaps pickup instructions for
+              arrival time and the drop-off entrance instead of carrying
+              yesterday’s information forward.
+            </p>
+            <p>
+              <a class="action" href="slide-demo.html"
+                >Try the sample ride <span aria-hidden="true">↗</span></a
+              >
+            </p>
+          </section>
+          <section id="recovery" class="case-section">
+            <h2>
+              <span class="section-no">04</span>When the meetup goes wrong
+            </h2>
+            <p>
+              The happy path can fit in four screens. The underlying service
+              can’t. Before building beyond the prototype, I’d design a shared
+              recovery state for rider, driver and support. I would not silently
+              snap the pickup to a more convenient road. That might help
+              dispatch and leave the rider waiting at the old spot.
+            </p>
+            <div class="study-artifact">
+              <div class="artifact-heading">
+                <strong>Recovery states</strong
+                ><span
+                  >Proposed behaviour after a match, not part of the clickable
+                  ride.</span
+                >
+              </div>
+              <div
+                class="handoff"
+                aria-label="Proposed pickup change, shown from both sides"
+              >
+                <div>
+                  <span>RIDER / CHANGE REQUESTED</span
+                  ><b>Asking your driver to move</b>
+                  <p>Current pickup: Cowcross Street exit</p>
+                  <p>Proposed pickup: north forecourt</p>
+                  <small>Wait for confirmation before moving.</small>
+                </div>
+                <div>
+                  <span>DRIVER / RESPONSE NEEDED</span
+                  ><b>Rider asked to change pickup</b>
+                  <p>Current pickup: Cowcross Street exit</p>
+                  <p>Proposed pickup: north forecourt</p>
+                  <small class="mock-action">Accept change</small
+                  ><small class="mock-action">Can’t stop there</small>
+                </div>
+              </div>
+              <dl class="spec">
+                <div>
+                  <dt>Rider comes out at the wrong exit</dt>
+                  <dd>
+                    Keep the original meeting point visible. Show walking
+                    directions or let the rider request a new point. Send the
+                    replacement to the driver for confirmation.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Driver can’t safely stop</dt>
+                  <dd>
+                    Mark the point as unavailable, retain its name for context,
+                    and offer a verified alternative. Update both views only
+                    after it’s agreed.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Map or location goes stale</dt>
+                  <dd>
+                    Show when the location was last updated. Keep the last
+                    agreed text directions and plate available without a live
+                    map.
+                  </dd>
+                </div>
+              </dl>
+            </div>
+            <p>
+              A change would carry the existing pickup version, the proposed
+              replacement and which side has acknowledged it. While one side
+              hasn’t confirmed, both views should still show the last agreed
+              point. On a weak connection, the last update time matters more
+              than a dot pretending to move.
+            </p>
+          </section>
+          <section id="measure" class="case-section">
+            <h2><span class="section-no">05</span>How I’d test it</h2>
+            <p>
+              I’d start with scenario-based sessions with riders and drivers
+              separately, then pair people at a station exit. Give them the same
+              destination and deliberately put one person on the wrong side of
+              the road in a safe simulation. Compare the pin-first screen and
+              the named-point screen. Ask people to point to where they’d wait
+              and say how they’d identify the car before showing any help.
+            </p>
+            <div class="study-artifact">
+              <div class="artifact-heading">
+                <strong>What counts as better?</strong
+                ><span>A test plan, not reported results.</span>
+              </div>
+              <dl class="spec">
+                <div>
+                  <dt>Find the right place</dt>
+                  <dd>
+                    Correct exit and waiting point on first attempt, before any
+                    help.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Complete the handoff</dt>
+                  <dd>
+                    Time from driver arrival to trip start, with pickup-related
+                    calls or messages counted separately.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Catch the wrong match</dt>
+                  <dd>
+                    Watch for riders accepting a mismatched plate or following a
+                    stale point. Check whether confident wrong answers rise.
+                  </dd>
+                </div>
+              </dl>
+            </div>
+            <p>
+              I’d watch especially for a false sense of certainty: a faster
+              meetup isn’t worth it if more people confidently choose the wrong
+              vehicle or entrance. Only after the usability check would I run a
+              small, operationally staffed pilot. These are proposed measures,
+              not project outcomes.
+            </p>
+            <p class="refs">
+              Design references:
+              <a
+                href="https://help.uber.com/riders/article/how-to-identify-a-driver-and-their-vehicle?nodeId=02746faf-1bc6-4d3f-8ba2-ab35f36d7191"
+                >Uber on identifying a driver and vehicle</a
+              >
+              ·
+              <a
+                href="https://help.uber.com/en/driving-and-delivering/article/picking-up-riders?nodeId=3babfaf5-9075-4f62-b0de-b104c0e9af13"
+                >Uber’s driver pickup guidance</a
+              >
+              ·
+              <a
+                href="https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing"
+                >GOV.UK’s moderated testing guide</a
+              >.
+            </p>
+          </section>
+        </article>
+      </div>
+      <div class="next">
+        <a class="text-link" href="index.html#work">← All work</a
+        ><a class="text-link" href="mochi.html">Next: Mochi Doro →</a>
+      </div>
+    </main>
+    <dialog class="viewer" aria-label="Design screen viewer">
+      <header>
+        <p class="viewer-title" aria-live="polite"></p>
+        <button type="button" data-close aria-label="Close viewer">×</button>
+      </header>
+      <div class="viewer-image"><img alt="" /></div>
+      <div class="viewer-controls">
+        <button type="button" data-prev aria-label="Previous screen">←</button
+        ><span class="viewer-count"></span
+        ><button type="button" data-next aria-label="Next screen">→</button>
+      </div>
+    </dialog>
+    <footer class="site-foot site-width">
+      <span>Amrutha Muralidhar</span
+      ><a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </body>
+</html>
